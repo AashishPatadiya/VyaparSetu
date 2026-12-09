@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#7B263A"
+        android:pathData="M36,4C18.33,4 4,18.33 4,36C4,53.67 18.33,68 36,68C53.67,68 68,53.67 68,36C68,18.33 53.67,4 36,4Z"/>
+    <!-- Outer Accent Ring -->
+    <path
+        android:strokeColor="#C49A52"
+        android:strokeWidth="2.5"
+        android:pathData="M36,9C21.09,9 9,21.09 9,36C9,50.91 21.09,63 36,63C50.91,63 63,50.91 63,36C63,21.09 50.91,9 36,9Z"/>
+    <!-- Store / Bridge Building Icon -->
+    <path
+        android:fillColor="#C49A52"
+        android:pathData="M36,20L18,29V32H54V29L36,20Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,35H26V48H22V35ZM30,35H34V48H30V35ZM38,35H42V48H38V35ZM46,35H50V48H46V35Z"/>
+    <path
+        android:fillColor="#C49A52"
+        android:pathData="M18,50H54V53H18V50Z"/>
+</vector>

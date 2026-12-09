@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.VyaparSetu" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Brand Colors for Night theme -->
+        <item name="colorPrimary">@color/primary_light</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/secondary_light</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:colorBackground">#1A1718</item>
+        <item name="colorSurface">#262224</item>
+        <item name="colorOnSurface">#EFEBEA</item>
+        <item name="colorOnSurfaceVariant">#C7C0C3</item>
+        <item name="colorError">#FFB4AB</item>
+
+        <!-- Window Insets & System Bars -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

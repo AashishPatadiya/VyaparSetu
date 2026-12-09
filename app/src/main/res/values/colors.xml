@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="primary">#7B263A</color>
+    <color name="primary_dark">#521827</color>
+    <color name="primary_light">#A3485E</color>
+    <color name="secondary">#C49A52</color>
+    <color name="secondary_light">#E5C583</color>
+
+    <!-- Background & Surface -->
+    <color name="bg_light">#FAF7F2</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="card_stroke">#E2DCD5</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1C1B1F</color>
+    <color name="text_secondary">#5C5760</color>
+    <color name="text_hint">#9A949D</color>
+
+    <!-- Status & Basic -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#242424</color>
+    <color name="gray_100">#F3F2F0</color>
+    <color name="error_red">#BA1A1A</color>
+</resources>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1026977931164",
+    "firebase_url": "https://vyaparsetu-d6399-default-rtdb.firebaseio.com",
+    "project_id": "vyaparsetu-d6399",
+    "storage_bucket": "vyaparsetu-d6399.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026977931164:android:9ed606d0c0b75e2bfff259",
+        "android_client_info": {
+          "package_name": "com.example.vyaparsetu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcIcOw9yQMxiZLnZbvNK1TfiOBkvo36NE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
